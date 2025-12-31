@@ -1,0 +1,330 @@
+/* ================== RESET ================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f6f7f8;
+}
+section {
+    margin: 20px;
+}
+
+/* ================== COLORS ================== */
+:root {
+  --green-main: #0f6b3f;
+  --green-dark: #0b4f2f;
+  --red-main: #e30613;
+  --text-dark: #1f2937;
+  --text-gray: #475569;
+}
+
+/* ================== LAYOUT ================== */
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ================== SIDEBAR ================== */
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, var(--green-main), var(--green-dark));
+  color: #fff;
+  padding: 30px 20px;
+  position: relative;
+}
+.logo {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   height: 100px;
+   padding-top:20px ;
+   border-radius: 10px;
+}
+.logo img {
+  max-width: 200px;
+  margin-bottom: 30px;
+}
+
+.sidebar nav a {
+  display: block;
+  padding: 11px 16px;
+  margin-bottom: 8px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 22px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.sidebar-footer {
+  position: absolute;
+  bottom: 20px;
+  font-size: 13px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+/* ================== CONTENT ================== */
+.content {
+  flex: 1;
+  padding: 30px 40px;
+}
+
+/* ================== TOP BAR ================== */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.breadcrumbs {
+  color: var(--text-gray);
+  font-size: 14px;
+}
+
+/* ================== BUTTONS ================== */
+.btn-main {
+  background: var(--red-main);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 22px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn-main:hover {
+  opacity: 0.9;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--red-main);
+  color: var(--red-main);
+  padding: 8px 18px;
+  border-radius: 22px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+/* ================== TITLES ================== */
+.page-title {
+  margin: 28px 0;
+  font-size: 34px;
+  color: var(--green-main);
+}
+
+/* ================== PRODUCT CARD ================== */
+.product-card {
+  background: #fff;
+  border-radius: 22px;
+  padding: 40px;
+  display: flex;
+  gap: 40px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+}
+
+.product-image img {
+  width: 260px;
+}
+
+.product-info h2 {
+  margin-bottom: 22px;
+  color: var(--text-dark);
+}
+
+.product-info p {
+  margin-bottom: 12px;
+  color: var(--text-gray);
+  font-size: 15px;
+}
+
+/* ================== DOWNLOAD ================== */
+.download {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+/* ================== ADAPTIVE ================== */
+
+/* ---------- Tablets (до 1024px) ---------- */
+@media (max-width: 1024px) {
+
+  .content {
+    padding: 25px;
+  }
+
+  .product-card {
+    padding: 30px;
+    gap: 30px;
+  }
+
+  .product-image img {
+    width: 220px;
+  }
+
+  .page-title {
+    font-size: 30px;
+  }
+}
+
+/* ---------- Mobile (до 768px) ---------- */
+@media (max-width: 768px) {
+
+  /* layout */
+  .layout {
+    flex-direction: column;
+  }
+
+  /* sidebar */
+  .sidebar {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .sidebar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .sidebar nav a {
+    flex: 1 1 45%;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .sidebar-footer {
+    position: static;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  /* top bar */
+  .top-bar {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+
+  /* product */
+  .product-card {
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .product-image {
+    text-align: center;
+  }
+
+  .product-image img {
+    width: 200px;
+  }
+
+  .product-info h2 {
+    font-size: 20px;
+  }
+
+  .download {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+}
+
+/* ---------- Small phones (до 480px) ---------- */
+@media (max-width: 480px) {
+
+  .content {
+    padding: 16px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .breadcrumbs {
+    font-size: 12px;
+  }
+
+  .btn-main,
+  .btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+
+  .sidebar nav a {
+    flex: 1 1 100%;
+  }
+
+  .product-image img {
+    width: 180px;
+  }
+}
+
+/* ================== SQUARE CATALOG CARDS ================== */
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.catalog-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+
+  /* КВАДРАТ */
+  aspect-ratio: 1 / 1;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.catalog-card:hover {
+  transform: translateY(-6px);
+}
+
+/* КАРТИНКА */
+.catalog-card img {
+  max-height: 55%;
+  width: auto;
+  margin-bottom: 12px;
+}
+
+/* ТЕКСТ */
+.catalog-card h3 {
+  font-size: 16px;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.catalog-card p {
+  font-size: 14px;
+  color: var(--text-gray);
+}
